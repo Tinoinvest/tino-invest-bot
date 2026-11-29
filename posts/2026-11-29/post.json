@@ -1,0 +1,102 @@
+{
+  "fecha": "2026-11-29",
+  "pilar": "Pregunta abierta",
+  "tema": "¿Alquilarías en dólares o en guaraníes?",
+  "texto": "Pregunta del domingo 👇\n\nSi tuvieras un depto para alquilar, ¿lo cobrarías en dólares o en guaraníes?\n\nEn 2026 el guaraní se fortaleció más de 8% frente al dólar.\n\nEjemplo: un alquiler de USD 500 con el dólar a G. 6.500 son G. 3.250.000. Con el dólar a G. 6.000, son G. 3.000.000.\n\nMisma casa, misma plata en USD, distinto bolsillo.\n\n¿Vos cuál elegirías? Contame y, si querés más detalle, comentá INFO y te escribo.",
+  "fuente": "Fuente: Última Hora, BCP · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Pregunta abierta",
+      "titulo": "¿Alquilarías en USD o en guaraníes?",
+      "texto": "Hagamos la cuenta simple.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Lo que pasó en 2026",
+      "prefijo": "",
+      "valor": "+8",
+      "unidad": "%",
+      "texto": "El guaraní se **fortaleció más de 8%** frente al dólar en lo que va del año (a julio).",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Ejemplo · Dólar a G. 6.500",
+      "valor": "500",
+      "etiqueta": "USD de alquiler por mes",
+      "operacion": "× G. 6.500",
+      "resultado": "3.250.000",
+      "texto": "Guaraníes que recibís por mes.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Ejemplo · Dólar a G. 6.000",
+      "valor": "500",
+      "etiqueta": "USD de alquiler por mes",
+      "operacion": "× G. 6.000",
+      "resultado": "3.000.000",
+      "texto": "Mismos USD, G. 250.000 menos.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Cada moneda tiene su costo",
+      "items": [
+        {
+          "etiqueta": "Cobrar en USD",
+          "valor": "Cambia tu bolsillo"
+        },
+        {
+          "etiqueta": "Cobrar en guaraníes",
+          "valor": "Cambia el valor en USD"
+        }
+      ],
+      "etiqueta": "No hay opción sin riesgo",
+      "resultado": "Elegí",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Tu turno",
+      "barras": [],
+      "titulo": "¿Dólares o guaraníes? Contame.",
+      "texto": "Cifras de ejemplo, no son una predicción.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
