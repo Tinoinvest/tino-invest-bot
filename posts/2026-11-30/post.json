@@ -1,0 +1,104 @@
+{
+  "fecha": "2026-11-30",
+  "pilar": "El dato de la semana",
+  "tema": "27 días para alquilar vs. 5 meses para vender",
+  "texto": "¿Cuánto tarda en cerrarse un alquiler en Paraguay? ¿Y una venta?\n\nEl dato de la semana 👇\n\nSegún InfoCasas, un alquiler se cierra en ~27 días.\nUna venta, en ~5 meses.\n\nO sea: vender tarda ~5 veces más.\n\nPor eso un inmueble no es plata en el bolsillo: si necesitás salir rápido, puede costarte tiempo o precio.\n\nEn los slides te muestro la cuenta.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: InfoCasas vía Última Hora (jun. 2026) · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Paraguay · Liquidez",
+      "titulo": "¿Cuánto tarda en cerrarse?",
+      "texto": "Alquilar vs. vender.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Alquilar",
+      "prefijo": "",
+      "valor": "27",
+      "unidad": "días",
+      "texto": "Lo que tarda en promedio **un alquiler** en cerrarse desde que se publica.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Vender",
+      "prefijo": "",
+      "valor": "~5",
+      "unidad": "meses",
+      "texto": "Lo que tarda en promedio **una venta** en cerrarse.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Hagamos la cuenta",
+      "valor": "150",
+      "etiqueta": "días para vender (5 meses)",
+      "operacion": "÷ 27 días",
+      "resultado": "~5,5x",
+      "texto": "Vender tarda **~5 veces más** que alquilar.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Lo que significa",
+      "valor": "~USD 500",
+      "unidad": "",
+      "texto": "Es lo que **no cobrás** en 27 días vacíos, con un alquiler de ~USD 550/mes. Estimación.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Tiempo hasta cerrar",
+      "barras": [
+        {
+          "etiqueta": "Alquiler",
+          "valor_texto": "27 días",
+          "valor_num": 27
+        },
+        {
+          "etiqueta": "Venta",
+          "valor_texto": "~150 días",
+          "valor_num": 150
+        }
+      ],
+      "titulo": "Un inmueble no se convierte en efectivo ya.",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
