@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-01",
+  "pilar": "Primera inversión",
+  "tema": "¿En cuántos años se paga un depto con el alquiler?",
+  "texto": "¿En cuántos años se paga un depto con su propio alquiler?\n\nHagamos la cuenta 👇\n\nUn monoambiente de ~USD 75.000 que rinde ~USD 6.600 al año se \"pagaría\" en ~11 años.\n\nPero restale expensas, impuestos y algún mes vacío: quedan ~USD 4.875 netos.\n\nEntonces son ~15 años.\n\nNo es rápido, pero el depto sigue siendo tuyo después. En los slides está la cuenta paso a paso.\n\nSi estás pensando en tu primera inversión, comentá INFO y lo charlamos.",
+  "fuente": "Cifras ilustrativas · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Primera inversión · Recupero",
+      "titulo": "¿En cuántos años se paga un depto?",
+      "texto": "Hagamos la cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · Lo que ponés",
+      "prefijo": "USD",
+      "valor": "75.000",
+      "unidad": "",
+      "texto": "Precio de un **monoambiente** de ejemplo en Asunción.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Sin gastos",
+      "valor": "75.000",
+      "etiqueta": "USD de precio",
+      "operacion": "÷ 6.600 al año",
+      "resultado": "11,4",
+      "texto": "años, si el alquiler fuera todo para vos.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 3 · Los gastos al año",
+      "items": [
+        {
+          "etiqueta": "Expensas",
+          "valor": "− USD 675"
+        },
+        {
+          "etiqueta": "Impuestos y mantenimiento",
+          "valor": "− USD 525"
+        },
+        {
+          "etiqueta": "Un mes sin inquilino",
+          "valor": "− USD 525"
+        }
+      ],
+      "etiqueta": "Te queda neto por año (USD)",
+      "resultado": "~4.875",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 4 · El recupero real",
+      "valor": "~15",
+      "unidad": "años",
+      "texto": "75.000 ÷ 4.875 = 15,4\nAsí se \"paga\" con el **alquiler neto**, sin contar si el precio sube o baja.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Años para recuperar la inversión",
+      "barras": [
+        {
+          "etiqueta": "Sin gastos (bruto)",
+          "valor_texto": "~11 años",
+          "valor_num": 11.4
+        },
+        {
+          "etiqueta": "Con gastos (neto)",
+          "valor_texto": "~15 años",
+          "valor_num": 15.4
+        }
+      ],
+      "titulo": "No es rápido. Es un plan a largo plazo.",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
