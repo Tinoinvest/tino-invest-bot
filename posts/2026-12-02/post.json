@@ -1,0 +1,122 @@
+{
+  "fecha": "2026-12-02",
+  "pilar": "Barrios y ciudades",
+  "tema": "Ciudad del Este: estudiantes brasileños y alquileres",
+  "texto": "¿Por qué los alquileres en Ciudad del Este se dispararon?\n\nUn motor: ~22.000 estudiantes brasileños de Medicina en Alto Paraná.\n\nUn monoambiente pasó de G. 800.000 a G. 1.700.000 como mínimo (~2,1 veces). Cerca de una universidad, G. 2.300.000.\n\nOjo: depende mucho de un solo tipo de inquilino. Antes de mirar, preguntate quién va a alquilar y por qué.\n\nDetalle en los slides 👇\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: Última Hora, Infonegocios (jul. 2026) · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Ciudad del Este · Alquileres",
+      "titulo": "¿Por qué sube tanto el alquiler en CDE?",
+      "texto": "Todo pasa por los estudiantes.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "El motor de la demanda",
+      "prefijo": "~",
+      "valor": "22.000",
+      "unidad": "",
+      "texto": "estudiantes brasileños de **Medicina** cursan en Alto Paraná, según Última Hora.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 1 · Cuánto subió",
+      "valor": "800.000",
+      "etiqueta": "G. por mes: monoambiente mínimo antes",
+      "operacion": "hoy: 1.700.000",
+      "resultado": "+112,5%",
+      "texto": "Es ~2,1 veces el alquiler de antes.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 2 · La zona pesa",
+      "valor": "+35",
+      "unidad": "%",
+      "texto": "Cerca de una universidad piden G. 2.300.000 contra G. 1.700.000 del mínimo. **Ubicación = demanda.**",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 3 · El riesgo honesto",
+      "items": [
+        {
+          "etiqueta": "Un solo tipo de inquilino",
+          "valor": "Estudiantes"
+        },
+        {
+          "etiqueta": "Si baja la demanda",
+          "valor": "Más vacíos"
+        },
+        {
+          "etiqueta": "Dato de alquiler",
+          "valor": "Puntual"
+        }
+      ],
+      "etiqueta": "Cuidado con",
+      "resultado": "Depender",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Monoambiente en CDE (G. por mes)",
+      "barras": [
+        {
+          "etiqueta": "Antes (mínimo)",
+          "valor_texto": "800.000",
+          "valor_num": 800000
+        },
+        {
+          "etiqueta": "Hoy (mínimo)",
+          "valor_texto": "1.700.000",
+          "valor_num": 1700000
+        },
+        {
+          "etiqueta": "Cerca de universidad",
+          "valor_texto": "2.300.000",
+          "valor_num": 2300000
+        }
+      ],
+      "titulo": "Mirá quién alquila, no solo cuánto",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
