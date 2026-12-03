@@ -1,0 +1,109 @@
+{
+  "fecha": "2026-12-03",
+  "pilar": "Hagamos la cuenta",
+  "tema": "Con USD 100.000: cuántos m² comprás y cuánto cobrás",
+  "texto": "¿Qué te compran USD 100.000 en Asunción?\n\nHagamos la cuenta 👇\n\nA ~USD 2.000 el m², son ~50 m².\nEl alquiler va de USD 6 a 10 por m². Con USD 8: ~USD 400/mes.\n\nEso son ~USD 4.800 al año → ~4,8% bruto. Según la zona, entre 3,6% y 6%.\n\nAntes de gastos y meses vacíos. Son estimaciones, no promesas.\n\nEn los slides está la cuenta completa.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: La Nación (Capadei), avisos de portales · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Asunción · USD 100.000",
+      "titulo": "¿Qué te compran USD 100.000?",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "Hagamos la cuenta por m².",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 1 · Lo que comprás",
+      "titulo": "",
+      "prefijo": "",
+      "valor": "100.000",
+      "unidad": "",
+      "etiqueta": "USD ÷ ~2.000 USD por m²",
+      "operacion": "= metros cuadrados",
+      "resultado": "~50 m²",
+      "texto": "Precio de avisos de deptos chicos (estimado).",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 2 · Lo que te pagan",
+      "titulo": "",
+      "prefijo": "USD",
+      "valor": "6 a 10",
+      "unidad": "por m²",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "Alquiler mensual promedio en Asunción según la zona, según **Capadei**.",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 3 · Lo que cobrás",
+      "titulo": "",
+      "prefijo": "",
+      "valor": "400",
+      "unidad": "",
+      "etiqueta": "USD por mes (50 m² × USD 8)",
+      "operacion": "× 12 meses",
+      "resultado": "4.800",
+      "texto": "USD por año, en dólares.",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 4 · Rentabilidad bruta",
+      "titulo": "",
+      "prefijo": "",
+      "valor": "~4,8",
+      "unidad": "%",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "4.800 ÷ 100.000 = 0,048\nSegún la zona: entre **3,6% y 6%**, antes de gastos.",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Rango según la zona",
+      "titulo": "Cada zona cambia la cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "Estimaciones, antes de gastos.",
+      "items": [],
+      "barras": [
+        {
+          "etiqueta": "Alquiler a USD 6/m²",
+          "valor_texto": "~3,6%",
+          "valor_num": 3.6
+        },
+        {
+          "etiqueta": "Alquiler a USD 8/m²",
+          "valor_texto": "~4,8%",
+          "valor_num": 4.8
+        },
+        {
+          "etiqueta": "Alquiler a USD 10/m²",
+          "valor_texto": "~6%",
+          "valor_num": 6
+        }
+      ]
+    }
+  ]
+}
