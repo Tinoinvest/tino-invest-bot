@@ -1,0 +1,104 @@
+{
+  "fecha": "2026-12-04",
+  "pilar": "Errores y mitos",
+  "tema": "Error: no reservar plata para reparaciones",
+  "texto": "¿El alquiler es todo ganancia? Ojo con este error.\n\nEn Paraguay, si se rompe algo estructural (cañería principal, falla eléctrica grave), el arreglo lo paga el dueño, no el inquilino.\n\nHagamos la cuenta 👇\n\nUn depto de ~USD 75.000 rinde 8,8% bruto. Si reservás ~1% al año para reparaciones (~USD 750, estimado), baja a ~7,8%.\n\nNo es magia: es plata que sale igual. Mejor tenerla separada.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: Código Civil (vía Hoy, Infonegocios) · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Errores · Reparaciones",
+      "titulo": "¿El alquiler es todo ganancia?",
+      "texto": "El gasto que nadie cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Quién paga",
+      "prefijo": "",
+      "valor": "Dueño",
+      "unidad": "",
+      "texto": "Estructura, cañerías principales y fallas eléctricas graves **te tocan a vos**, no al inquilino.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 1 · Lo que te paga",
+      "valor": "550",
+      "etiqueta": "USD por mes de alquiler",
+      "operacion": "× 12 meses",
+      "resultado": "6.600",
+      "texto": "USD por año, sobre un depto de ~USD 75.000.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Reserva de reparaciones",
+      "valor": "75.000",
+      "etiqueta": "USD valor del depto",
+      "operacion": "× 1% al año",
+      "resultado": "~750",
+      "texto": "USD al año (estimación): ~1,4 meses de alquiler.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · Bruta con reserva",
+      "valor": "7,8",
+      "unidad": "%",
+      "texto": "8,8% − 1% de reserva. Todavía **antes** de expensas e impuestos.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Bruto vs. con reserva",
+      "barras": [
+        {
+          "etiqueta": "Rentabilidad bruta",
+          "valor_texto": "8,8%",
+          "valor_num": 8.8
+        },
+        {
+          "etiqueta": "Con reserva de reparaciones",
+          "valor_texto": "~7,8%",
+          "valor_num": 7.8
+        }
+      ],
+      "titulo": "Separá la plata antes de que se rompa.",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
