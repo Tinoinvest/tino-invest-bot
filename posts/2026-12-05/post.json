@@ -1,0 +1,93 @@
+{
+  "fecha": "2026-12-05",
+  "pilar": "Paraguay vs. la región",
+  "tema": "Estabilidad del guaraní y precios en dólares",
+  "texto": "¿Un guaraní fuerte es lo mismo que un guaraní estable?\n\nNo. En agosto el dólar costaba ~5.962 Gs, casi 20% menos que un año antes.\n\nUn alquiler de USD 550 eran ~3,28 millones de Gs. Con otro dólar, serían otros guaraníes.\n\nLa moneda sube y baja. Lo que ayuda es una inflación baja (1,7% en octubre) y una economía que creció 6,6% en 2025.\n\nEn los slides te muestro la cuenta 👇\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: BCP, EFE · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Paraguay vs. la región",
+      "titulo": "¿Guaraní fuerte es estable?",
+      "texto": "Hagamos la cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · El dólar bajó",
+      "prefijo": "",
+      "valor": "19,5",
+      "unidad": "%",
+      "texto": "Cayó el dólar en guaraníes frente a un año antes (**a inicios de agosto de 2026**).",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Un alquiler en USD",
+      "valor": "550",
+      "etiqueta": "USD por mes de alquiler",
+      "operacion": "× 5.962 Gs",
+      "resultado": "3,28 M",
+      "texto": "Gs por mes (~), dólar del 3/8/2026.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · Qué ayuda",
+      "valor": "1,7",
+      "unidad": "%",
+      "texto": "Inflación interanual de octubre. Con precios tranquilos, **el guaraní conserva su poder de compra**.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 4 · La economía",
+      "prefijo": "",
+      "valor": "6,6",
+      "unidad": "%",
+      "texto": "Creció la economía paraguaya en 2025. Entran dólares, pero **el cambio puede girar**.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Lo honesto",
+      "barras": [],
+      "titulo": "Menos sustos, pero no cero riesgo.",
+      "texto": "El BCP no fija el dólar: flota.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
