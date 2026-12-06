@@ -1,0 +1,92 @@
+{
+  "fecha": "2026-12-06",
+  "pilar": "Pregunta abierta",
+  "tema": "¿Renta mensual o valorización?",
+  "texto": "¿Qué preferís de un depto?\n\nA) Que te pague alquiler todos los meses.\nB) Que valga más con los años.\n\nUn ejemplo: en barrios de Asunción la renta bruta ronda ~6% (InfoCasas). En un depto de ~USD 100.000, eso es ~USD 6.000 al año.\n\nLa valorización, en cambio, no está garantizada.\n\n¿A o B? Contame abajo 👇\n\nSi estás pensando en tu primera inversión, comentá INFO y lo charlamos.",
+  "fuente": "Fuente: InfoCasas, Capadei · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Pregunta abierta",
+      "titulo": "¿Renta mensual o valorización?",
+      "texto": "Te leo en los comentarios.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Opción A · Renta",
+      "prefijo": "",
+      "valor": "~6",
+      "unidad": "%",
+      "texto": "Rentabilidad **bruta** por alquiler en barrios de Asunción como Villa Morra.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Ejemplo con una cuenta",
+      "valor": "100.000",
+      "etiqueta": "USD de un depto (ejemplo)",
+      "operacion": "× 6% anual",
+      "resultado": "6.000",
+      "texto": "USD por año, antes de gastos.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Opción B · Valorización",
+      "items": [
+        {
+          "etiqueta": "Depende de la zona",
+          "valor": "?"
+        },
+        {
+          "etiqueta": "Depende del momento",
+          "valor": "?"
+        },
+        {
+          "etiqueta": "Se cobra al vender",
+          "valor": "?"
+        }
+      ],
+      "etiqueta": "Garantizada",
+      "resultado": "No",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Tu turno",
+      "barras": [],
+      "titulo": "¿A, B o un poco de cada una?",
+      "texto": "Contame qué priorizás y por qué.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
