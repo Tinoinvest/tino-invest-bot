@@ -1,0 +1,93 @@
+{
+  "fecha": "2026-12-07",
+  "pilar": "El dato de la semana",
+  "tema": "La tasa del BCP en 5,50%: qué es y por qué importa",
+  "texto": "¿Qué es la tasa del Banco Central y por qué le importa a quien quiere invertir?\n\nEl dato 👇\n\nEl BCP mantiene su tasa de política monetaria en 5,50% anual.\n\nLa economía crece (+6,7% interanual en agosto) y la inflación de septiembre fue de 0,1% en el mes.\n\nNo es la tasa de tu crédito, pero marca el clima: con precios estables es más fácil planificar a largo plazo.\n\nEn los slides te lo explico.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: BCP, Última Hora (24/10/2026)",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Paraguay · Dato de la semana",
+      "titulo": "¿Qué es la tasa del Banco Central?",
+      "texto": "El número que marca el clima.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Tasa de política monetaria",
+      "valor": "5,50",
+      "unidad": "%",
+      "texto": "Es la tasa de referencia del BCP. La mantuvo **por unanimidad** en su última decisión.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "La economía crece",
+      "prefijo": "+",
+      "valor": "6,7",
+      "unidad": "%",
+      "texto": "Actividad económica de **agosto**, frente al mismo mes del año anterior.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Y los precios, tranquilos",
+      "prefijo": "",
+      "valor": "0,1",
+      "unidad": "%",
+      "texto": "Inflación de **septiembre** en el mes: se mantiene en niveles bajos.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Lo que proyecta el BCP",
+      "prefijo": "",
+      "valor": "5,0",
+      "unidad": "%",
+      "texto": "Crecimiento del **PIB 2026** proyectado. Antes esperaba 4,5%.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Ojo: no es magia",
+      "barras": [],
+      "titulo": "Estabilidad ayuda. No garantiza nada.",
+      "texto": "No es la tasa de un crédito ni asegura que un inmueble suba.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
