@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-08",
+  "pilar": "Primera inversión",
+  "tema": "Las 3 preguntas antes de tu primera inversión",
+  "texto": "¿Por dónde empiezo a invertir en inmuebles?\n\nAntes de mirar un solo depto, respondé 3 preguntas:\n\n1. ¿Para qué? ¿Renta mensual o valorización?\n2. ¿Hasta cuándo? Es una inversión de años, no de meses.\n3. ¿Qué colchón tengo? Un mes sin inquilino ya es ~8,3% menos de ingreso en el año.\n\nNo es magia: primero el plan, después el depto.\n\nEn los slides te muestro la cuenta 👇\n\nSi estás pensando en tu primera inversión, comentá INFO y lo charlamos.",
+  "fuente": "Fuente: cuenta ilustrativa · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Primera inversión",
+      "titulo": "¿Por dónde empiezo?",
+      "texto": "3 preguntas antes de comprar.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Antes de mirar deptos",
+      "prefijo": "",
+      "valor": "3",
+      "unidad": "",
+      "texto": "Preguntas: **para qué, hasta cuándo y con qué colchón**.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 1 · Un alquiler de ejemplo",
+      "valor": "600",
+      "etiqueta": "USD por mes (ejemplo)",
+      "operacion": "× 12 meses",
+      "resultado": "7.200",
+      "texto": "USD por año, si todo sale perfecto.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 2 · Un mes vacío",
+      "valor": "8,3",
+      "unidad": "%",
+      "texto": "1 mes de 12 sin inquilino: **menos ingreso** en el año. Por eso importa el colchón.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 3 · Tus 3 respuestas",
+      "items": [
+        {
+          "etiqueta": "¿Para qué?",
+          "valor": "Renta o valor"
+        },
+        {
+          "etiqueta": "¿Hasta cuándo?",
+          "valor": "Años"
+        },
+        {
+          "etiqueta": "¿Qué colchón?",
+          "valor": "Meses de gastos"
+        }
+      ],
+      "etiqueta": "Con las 3 claras",
+      "resultado": "Listo",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "La cuenta del ejemplo (USD/año)",
+      "barras": [
+        {
+          "etiqueta": "Alquiler 12 meses",
+          "valor_texto": "7.200",
+          "valor_num": 7200
+        },
+        {
+          "etiqueta": "Con 1 mes vacío",
+          "valor_texto": "6.600",
+          "valor_num": 6600
+        }
+      ],
+      "titulo": "Primero el plan, después el depto",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
