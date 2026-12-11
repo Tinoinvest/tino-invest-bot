@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-10",
+  "pilar": "Hagamos la cuenta",
+  "tema": "¿Conviene pedir un préstamo en USD para comprar un depto?",
+  "texto": "¿Conviene pedir un préstamo para comprar un depto y alquilarlo?\n\nHagamos la cuenta 👇\n\nDepto de ~USD 100.000 que te deja ~6% neto: ~USD 6.000 al año.\n\nSi ponés la mitad y pedís USD 50.000 a ~7,6%, pagás ~USD 3.785 de intereses.\n\nTe quedan ~USD 2.215 sobre tus USD 50.000: ~4,4%.\n\nSi el crédito cuesta más que lo que rinde el alquiler, el préstamo te resta.\n\nEn los slides está la cuenta completa.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: BCP, Última Hora · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Crédito · Alquiler",
+      "titulo": "¿Conviene pedir un préstamo?",
+      "texto": "Hagamos la cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · El depto",
+      "prefijo": "USD",
+      "valor": "100.000",
+      "unidad": "",
+      "texto": "Un depto de ejemplo. Ponés **la mitad** y pedís prestados USD 50.000.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Lo que rinde",
+      "valor": "100.000",
+      "etiqueta": "USD de valor del depto",
+      "operacion": "× 6% neto",
+      "resultado": "6.000",
+      "texto": "USD por año de alquiler neto (estimado).",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · Lo que cuesta el crédito",
+      "valor": "7,57",
+      "unidad": "%",
+      "texto": "Tasa promedio en dólares del sistema (jul. 2026). La de una hipoteca puede variar.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 4 · Lo que te queda",
+      "items": [
+        {
+          "etiqueta": "Alquiler neto al año",
+          "valor": "6.000"
+        },
+        {
+          "etiqueta": "Intereses (50.000 × 7,57%)",
+          "valor": "− 3.785"
+        },
+        {
+          "etiqueta": "Queda sobre tus 50.000",
+          "valor": "2.215"
+        }
+      ],
+      "etiqueta": "Rinde sobre lo tuyo",
+      "resultado": "~4,4%",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "¿Contra qué lo comparo?",
+      "barras": [
+        {
+          "etiqueta": "Comprar sin préstamo",
+          "valor_texto": "~6%",
+          "valor_num": 6
+        },
+        {
+          "etiqueta": "Comprar con 50% de préstamo",
+          "valor_texto": "~4,4%",
+          "valor_num": 4.4
+        }
+      ],
+      "titulo": "Si el crédito cuesta más, resta.",
+      "texto": "Cuenta simple: sin amortización ni gastos.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
