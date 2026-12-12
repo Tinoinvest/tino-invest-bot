@@ -1,0 +1,104 @@
+{
+  "fecha": "2026-12-11",
+  "pilar": "Errores y mitos",
+  "tema": "Mito: el depto siempre rinde más que el banco",
+  "texto": "¿Es cierto que un depto rinde más que el banco?\n\nHagamos la cuenta con USD 100.000 👇\n\nEn el banco, a ~3,58% (tasa pasiva promedio en dólares), son ~USD 3.580 al año.\nEn un depto, con ~6% neto, son ~USD 6.000.\n\nSí, la diferencia existe: ~USD 2.420.\n\nPero no es regalo: pagás con meses vacíos, reparaciones y plata menos líquida.\n\nSi estás pensando en tu primera inversión, comentá INFO y lo charlamos.",
+  "fuente": "Fuente: BCP, Última Hora · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Mito · Banco vs. depto",
+      "titulo": "¿El depto siempre le gana al banco?",
+      "texto": "Hagamos la cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · Lo que paga el banco",
+      "prefijo": "",
+      "valor": "3,58",
+      "unidad": "%",
+      "texto": "Tasa **pasiva promedio** en dólares del sistema (sept. 2026). Es un promedio, no un banco puntual.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Con USD 100.000",
+      "valor": "100.000",
+      "etiqueta": "USD en el banco",
+      "operacion": "× 3,58%",
+      "resultado": "~3.580",
+      "texto": "USD por año, sin inquilinos ni arreglos.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 3 · Lo que da el depto",
+      "valor": "100.000",
+      "etiqueta": "USD en un depto",
+      "operacion": "× ~6% neto",
+      "resultado": "~6.000",
+      "texto": "USD por año, ya sin gastos (estimación).",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 4 · La diferencia",
+      "valor": "~2.420",
+      "unidad": "USD",
+      "texto": "Por año a favor del depto. Pero es el **pago por el riesgo**, no plata gratis.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Lo que pagás por esa diferencia",
+      "barras": [
+        {
+          "etiqueta": "Banco (tasa pasiva USD)",
+          "valor_texto": "~3,6%",
+          "valor_num": 3.58
+        },
+        {
+          "etiqueta": "Depto en Asunción (neto)",
+          "valor_texto": "~6%",
+          "valor_num": 6
+        }
+      ],
+      "titulo": "Rinde más, pero con más riesgo.",
+      "texto": "Meses vacíos, reparaciones y menos liquidez.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
