@@ -1,0 +1,113 @@
+{
+  "fecha": "2026-12-12",
+  "pilar": "Hagamos la cuenta",
+  "tema": "¿Cuántos deptos para cobrar un sueldo mínimo con alquileres?",
+  "texto": "¿Cuántos deptos necesitás para cobrar un sueldo mínimo con alquileres?\n\nHagamos la cuenta 👇\n\nEn Asunción se alquila a USD 6 a 10 por m². Tomemos USD 8.\nUn depto de 50 m² → ~USD 400/mes.\n\nRestale gastos y algún mes vacío (~15%) y te quedan ~USD 340.\n\nEl sueldo mínimo es ~USD 500.\nEso son ~1,5 deptos → casi 2.\n\nVivir de rentas se arma de a poco. Los slides tienen la cuenta completa.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: La Nación (Capadei), Infobae, ABC · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Asunción · Vivir de rentas",
+      "titulo": "¿Cuántos deptos para un sueldo?",
+      "texto": "Hagamos la cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · El alquiler por m²",
+      "prefijo": "USD",
+      "valor": "8",
+      "unidad": "/m²",
+      "texto": "En Asunción se alquila entre **USD 6 y 10 por m²**, según la zona. Usamos el punto medio.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Un depto de 50 m²",
+      "valor": "8",
+      "etiqueta": "USD por m² por mes",
+      "operacion": "× 50 m²",
+      "resultado": "400",
+      "texto": "USD por mes (tamaño estimado).",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 3 · Restale los gastos",
+      "items": [
+        {
+          "etiqueta": "Alquiler bruto",
+          "valor": "USD 400"
+        },
+        {
+          "etiqueta": "Gastos y mes vacío (~15%)",
+          "valor": "− USD 60"
+        }
+      ],
+      "etiqueta": "Te queda por mes (USD)",
+      "resultado": "~340",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 4 · Contra el sueldo mínimo",
+      "valor": "~2",
+      "unidad": "deptos",
+      "texto": "El mínimo es G. 3.044.000 (~USD 500). 500 ÷ 340 = 1,5 → **casi 2 deptos** como este.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Por mes, en USD",
+      "barras": [
+        {
+          "etiqueta": "Sueldo mínimo",
+          "valor_texto": "~500",
+          "valor_num": 500
+        },
+        {
+          "etiqueta": "1 depto de 50 m² (neto)",
+          "valor_texto": "~340",
+          "valor_num": 340
+        }
+      ],
+      "titulo": "Vivir de rentas se arma de a poco",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
