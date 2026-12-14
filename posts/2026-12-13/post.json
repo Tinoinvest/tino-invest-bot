@@ -1,0 +1,122 @@
+{
+  "fecha": "2026-12-13",
+  "pilar": "Pregunta abierta",
+  "tema": "¿A cuántos años pensás tu inversión?",
+  "texto": "Pregunta para charlar 👇\n\nSi compraras un depto para alquilar, ¿a cuántos años lo pensarías?\n\nEjemplo ilustrativo: un depto de ~USD 75.000 con ~6,5% neto deja ~USD 4.875 al año.\n\n5 años: ~USD 24.375\n10 años: ~USD 48.750\n20 años: ~USD 97.500\n\nEl tiempo es parte de la cuenta. Más detalle en los slides.\n\n¿5, 10 o 20? Contame y comentá INFO y te escribo.",
+  "fuente": "Cifras ilustrativas · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Pregunta abierta",
+      "titulo": "¿A cuántos años lo pensás?",
+      "texto": "5, 10 o 20: ¿cuál elegís?",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "El punto de partida",
+      "prefijo": "USD",
+      "valor": "75.000",
+      "unidad": "",
+      "texto": "Un depto de ejemplo que rinde **~6,5% neto** al año. Cifras ilustrativas.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 1 · Lo que deja por año",
+      "valor": "75.000",
+      "etiqueta": "USD de inversión",
+      "operacion": "× 6,5%",
+      "resultado": "4.875",
+      "texto": "USD netos por año, aprox.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 2 · Sumá los años",
+      "items": [
+        {
+          "etiqueta": "5 años",
+          "valor": "~24.375"
+        },
+        {
+          "etiqueta": "10 años",
+          "valor": "~48.750"
+        },
+        {
+          "etiqueta": "20 años",
+          "valor": "~97.500"
+        }
+      ],
+      "etiqueta": "USD acumulados",
+      "resultado": "~USD",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Ojo con la cuenta",
+      "valor": "20",
+      "unidad": "años",
+      "texto": "Sin ajustes, vacancia extra ni cambios de precio. **El tiempo ayuda, pero no es garantía.**",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Tu turno",
+      "barras": [
+        {
+          "etiqueta": "5 años",
+          "valor_texto": "~24.375",
+          "valor_num": 24375
+        },
+        {
+          "etiqueta": "10 años",
+          "valor_texto": "~48.750",
+          "valor_num": 48750
+        },
+        {
+          "etiqueta": "20 años",
+          "valor_texto": "~97.500",
+          "valor_num": 97500
+        }
+      ],
+      "titulo": "¿5, 10 o 20? Contame en comentarios.",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
