@@ -1,0 +1,112 @@
+{
+  "fecha": "2026-12-15",
+  "pilar": "Primera inversión",
+  "tema": "Alquiler por m²: cómo saber si el precio es justo",
+  "texto": "¿Cómo sabés si el alquiler de un depto está caro o barato?\n\nMirá el precio por m², no el total.\n\nEn Asunción el promedio ronda USD 6 a 10 por m². En barrios premium como Villa Morra o Las Lomas, ~USD 12 a 13,50.\n\nUn depto de 40 m² a USD 8 el m² son ~USD 320 al mes.\n\nCon ese número comparás cualquier depto en segundos 👇\n\nEn los slides te muestro la cuenta.\n\nSi estás pensando en tu primera inversión, comentá INFO y lo charlamos.",
+  "fuente": "Fuente: La Nación (Capadei, Remax), abril 2026 · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Primera inversión · Alquiler",
+      "titulo": "¿Cuánto vale el m² de alquiler?",
+      "texto": "Así comparás cualquier depto.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · El promedio",
+      "prefijo": "USD",
+      "valor": "6 a 10",
+      "unidad": "/m²",
+      "texto": "Alquiler promedio por **metro cuadrado** en Asunción, según Capadei (abril 2026).",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Hagamos la cuenta",
+      "valor": "8",
+      "etiqueta": "USD por m² (punto medio)",
+      "operacion": "× 40 m²",
+      "resultado": "320",
+      "texto": "USD por mes, en un depto chico. **Estimación.**",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 3 · Barrios premium",
+      "items": [
+        {
+          "etiqueta": "Las Lomas",
+          "valor": "~USD 13,50"
+        },
+        {
+          "etiqueta": "Manorá",
+          "valor": "~USD 12,50"
+        },
+        {
+          "etiqueta": "Villa Morra",
+          "valor": "~USD 12"
+        },
+        {
+          "etiqueta": "Ycuá Satí",
+          "valor": "~USD 11"
+        }
+      ],
+      "etiqueta": "Promedio general por m²",
+      "resultado": "6-10",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "El m² por barrio (USD)",
+      "barras": [
+        {
+          "etiqueta": "Promedio Asunción (medio)",
+          "valor_texto": "~8",
+          "valor_num": 8
+        },
+        {
+          "etiqueta": "Villa Morra",
+          "valor_texto": "~12",
+          "valor_num": 12
+        },
+        {
+          "etiqueta": "Las Lomas",
+          "valor_texto": "~13,50",
+          "valor_num": 13.5
+        }
+      ],
+      "titulo": "Comparar por m² te evita errores.",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
