@@ -1,15 +1,15 @@
 {
   "fecha": "2026-12-16",
   "pilar": "Barrios y ciudades",
-  "tema": "Barrios premium de Asunción: alquiler por m²",
-  "texto": "¿Qué barrio de Asunción paga más alquiler?\n\nEl promedio de la ciudad ronda USD 6 a 10 por m² al mes.\n\nEn zonas premium sube:\n📍 Las Lomas ~13,50\n📍 Manorá ~12,50\n📍 Villa Morra ~12\n📍 Ycuá Satí ~11\n\nUn depto de 100 m² en Villa Morra: ~USD 1.200/mes.\n\nEl inquilino paga por seguridad, equipamiento y servicios cerca.\n\nEn los slides está la cuenta.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
-  "fuente": "Fuente: La Nación (13/04/2026), Capadei, Remax, Civis · Estimaciones propias",
+  "tema": "Gran Asunción: cuánto menos cuesta el m² que en Asunción",
+  "texto": "¿Cuánto más barato es comprar en Gran Asunción?\n\nHagamos la cuenta 👇\n\nUn depto de 50 m²:\n• Asunción (~USD 1.736/m²): ~USD 86.800\n• Fernando de la Mora (~USD 1.164/m²): ~USD 58.200\n\nSon ~USD 28.600 menos, un 33%.\n\nPero menos precio no es mejor negocio: importan la zona exacta, la demanda de alquiler y la salida.\n\nEn los slides ves la cuenta.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
+  "fuente": "Fuente: Key-py (mayo 2026, precios de oferta) · Estimaciones propias",
   "slides": [
     {
       "tipo": "portada",
-      "kicker": "Asunción · Barrios",
-      "titulo": "¿Qué barrio paga más alquiler?",
-      "texto": "Miramos el alquiler por m².",
+      "kicker": "Gran Asunción · Precios",
+      "titulo": "¿Cuánto más barato es salir de Asunción?",
+      "texto": "Hagamos la cuenta.",
       "prefijo": "",
       "valor": "",
       "unidad": "",
@@ -21,26 +21,12 @@
     },
     {
       "tipo": "numero",
-      "kicker": "El promedio de la ciudad",
+      "kicker": "Paso 1 · Asunción",
       "prefijo": "USD",
-      "valor": "6 a 10",
-      "unidad": "",
-      "texto": "Alquiler mensual **por m²** en toda Asunción, según Capadei.",
+      "valor": "1.736",
+      "unidad": "/m²",
+      "texto": "Mediana de **precio de oferta** de deptos en Asunción, mayo 2026.",
       "titulo": "",
-      "etiqueta": "",
-      "operacion": "",
-      "resultado": "",
-      "items": [],
-      "barras": []
-    },
-    {
-      "tipo": "destacado",
-      "kicker": "Villa Morra",
-      "valor": "12",
-      "unidad": "USD/m²",
-      "texto": "Se pide ~USD 12 por m² al mes: **por encima** del promedio de la ciudad.",
-      "titulo": "",
-      "prefijo": "",
       "etiqueta": "",
       "operacion": "",
       "resultado": "",
@@ -49,12 +35,12 @@
     },
     {
       "tipo": "cuenta",
-      "kicker": "Hagamos la cuenta",
-      "valor": "12",
-      "etiqueta": "USD por m² al mes",
-      "operacion": "× 100 m²",
-      "resultado": "1.200",
-      "texto": "USD al mes. Rango de la zona: 1.100 a 1.350.",
+      "kicker": "Paso 2 · Un depto de 50 m²",
+      "valor": "1.164",
+      "etiqueta": "USD/m² en Fernando de la Mora",
+      "operacion": "× 50 m²",
+      "resultado": "58.200",
+      "texto": "USD por 50 m². En Asunción: ~USD 86.800.",
       "titulo": "",
       "prefijo": "",
       "unidad": "",
@@ -62,28 +48,38 @@
       "barras": []
     },
     {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · La diferencia",
+      "valor": "33",
+      "unidad": "%",
+      "texto": "Fernando de la Mora y San Lorenzo cuestan **~33% menos** por m². Lambaré, ~41% menos.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
       "tipo": "lista",
-      "kicker": "Alquiler por m² (USD/mes)",
+      "kicker": "Paso 4 · Ojo con esto",
       "items": [
         {
-          "etiqueta": "Las Lomas",
-          "valor": "~13,50"
+          "etiqueta": "Zona exacta",
+          "valor": "pesa mucho"
         },
         {
-          "etiqueta": "Manorá",
-          "valor": "~12,50"
+          "etiqueta": "Demanda de alquiler",
+          "valor": "revisala"
         },
         {
-          "etiqueta": "Villa Morra",
-          "valor": "~12"
-        },
-        {
-          "etiqueta": "Ycuá Satí",
-          "valor": "~11"
+          "etiqueta": "Muestra de avisos",
+          "valor": "a veces chica"
         }
       ],
-      "etiqueta": "Más caro vs. más barato, en 100 m²",
-      "resultado": "~USD 250",
+      "etiqueta": "Barato no es mejor",
+      "resultado": "Ojo",
       "titulo": "",
       "texto": "",
       "prefijo": "",
@@ -94,26 +90,26 @@
     },
     {
       "tipo": "cierre",
-      "kicker": "¿Contra qué lo comparo?",
+      "kicker": "USD por m² (oferta, mayo 2026)",
       "barras": [
         {
-          "etiqueta": "Promedio ciudad (punto medio)",
-          "valor_texto": "~8",
-          "valor_num": 8
+          "etiqueta": "Asunción",
+          "valor_texto": "1.736",
+          "valor_num": 1736
         },
         {
-          "etiqueta": "Villa Morra",
-          "valor_texto": "~12",
-          "valor_num": 12
+          "etiqueta": "Fernando de la Mora",
+          "valor_texto": "1.164",
+          "valor_num": 1164
         },
         {
-          "etiqueta": "Las Lomas",
-          "valor_texto": "~13,50",
-          "valor_num": 13.5
+          "etiqueta": "Lambaré",
+          "valor_texto": "1.019",
+          "valor_num": 1019
         }
       ],
-      "titulo": "El barrio pesa en el alquiler",
-      "texto": "Seguridad, equipamiento y servicios cerca.",
+      "titulo": "Menos precio no siempre es mejor negocio.",
+      "texto": "",
       "prefijo": "",
       "valor": "",
       "unidad": "",

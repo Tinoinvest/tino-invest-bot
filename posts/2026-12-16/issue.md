@@ -1,22 +1,20 @@
-**Pilar:** Barrios y ciudades · **Tema:** Barrios premium de Asunción: alquiler por m²
+**Pilar:** Barrios y ciudades · **Tema:** Gran Asunción: cuánto menos cuesta el m² que en Asunción
 
 ### Texto (412/500 caracteres)
 
-> ¿Qué barrio de Asunción paga más alquiler?
+> ¿Cuánto más barato es comprar en Gran Asunción?
 >
-> El promedio de la ciudad ronda USD 6 a 10 por m² al mes.
+> Hagamos la cuenta 👇
 >
-> En zonas premium sube:
-> 📍 Las Lomas ~13,50
-> 📍 Manorá ~12,50
-> 📍 Villa Morra ~12
-> 📍 Ycuá Satí ~11
+> Un depto de 50 m²:
+> • Asunción (~USD 1.736/m²): ~USD 86.800
+> • Fernando de la Mora (~USD 1.164/m²): ~USD 58.200
 >
-> Un depto de 100 m² en Villa Morra: ~USD 1.200/mes.
+> Son ~USD 28.600 menos, un 33%.
 >
-> El inquilino paga por seguridad, equipamiento y servicios cerca.
+> Pero menos precio no es mejor negocio: importan la zona exacta, la demanda de alquiler y la salida.
 >
-> En los slides está la cuenta.
+> En los slides ves la cuenta.
 >
 > ¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.
 
@@ -39,22 +37,24 @@
 
 # Investigación 2026-12-16 · Barrios y ciudades
 
-**Tema:** Barrios premium de Asunción: cuánto se paga de alquiler por m² (Las Lomas, Manorá, Villa Morra, Ycuá Satí) y por qué.
-Enfoque: comparar barrios (no "alquiler justo por m²" del 15/12) y qué buscan los inquilinos.
+**Tema elegido:** Gran Asunción: cuánto menos cuesta el m² en Fernando de la Mora, San Lorenzo y Lambaré que en Asunción (tema nuevo; el borrador anterior sobre barrios premium se descarta por estar ya listado como publicado).
 
-## Datos clave
-- Alquiler promedio en Asunción: USD 6 a 10 por m²/mes (Raúl Constantino, Capadei). La Nación, 13/04/2026.
-- Las Lomas (Carmelitas) ~USD 13,50/m² (rango 12-16); Manorá ~12,50; Villa Morra ~12; Ycuá Satí ~11 (Remax). La Nación, 13/04/2026.
-- Depto de 2 dormitorios de 100 m² en zona premium: USD 1.100 a 1.350/mes (Remax). La Nación, 13/04/2026.
-- Microzonas premium (Villa Morra, Las Lomas, Carmelitas, Ycuá Satí, Mburucuyá, Recoleta, parte de Manorá): ocupación cerca de 100% en alquiler tradicional (Civis). La Nación, 13/04/2026.
-- Lo que buscan los inquilinos: seguridad, equipamiento, servicios cerca, áreas verdes.
-- Los artículos consultados no traen precio de compra por m² ni rentabilidad: no se usan.
+## Datos clave (Key-py, "Mercado inmobiliario de Gran Asunción", 8/05/2026; medianas de precios de oferta de deptos, TC ref. Gs. 7.500/USD)
+- Asunción: USD 1.736/m² (9.278 avisos)
+- Fernando de la Mora: USD 1.164/m² (-33%; 151 avisos)
+- San Lorenzo: USD 1.160/m² (-33%; 35 avisos)
+- Lambaré: USD 1.019/m² (-41%; 55 avisos, muestra chica)
+- Luque: USD 1.319/m² (-24%)
+- Son precios de oferta, no de cierre.
 
-## Estimaciones / cuentas propias
-- 12 USD/m² × 100 m² = USD 1.200/mes (cuenta propia, dentro del rango citado).
-- Diferencia Las Lomas vs Ycuá Satí: (13,5 − 11) × 100 = ~USD 250/mes (cálculo propio).
-- Promedio ciudad "~8" en el gráfico = punto medio del rango 6-10 (estimación).
-- Los valores por m² son de una inmobiliaria (Remax): referencias, no un índice oficial.
+## Contraste (otras fuentes, metodologías distintas)
+- Tulugar (ago. 2026): FdlM ~1.230, San Lorenzo ~1.167, Lambaré ~1.108 USD/m². Orden similar.
+
+## Estimaciones propias
+- Depto de 50 m² (ejemplo ilustrativo): 1.736×50 = ~USD 86.800; 1.164×50 = ~USD 58.200; 1.019×50 = ~USD 50.950. Diferencia FdlM ~USD 28.600.
+
+## No usado
+- Alquileres por ciudad (Plataplace/Tulugar): muestras chicas y no confiables; sin dato oficial.
 
 
 </details>
