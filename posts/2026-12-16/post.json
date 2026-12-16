@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-16",
+  "pilar": "Barrios y ciudades",
+  "tema": "Barrios premium de Asunción: alquiler por m²",
+  "texto": "¿Qué barrio de Asunción paga más alquiler?\n\nEl promedio de la ciudad ronda USD 6 a 10 por m² al mes.\n\nEn zonas premium sube:\n📍 Las Lomas ~13,50\n📍 Manorá ~12,50\n📍 Villa Morra ~12\n📍 Ycuá Satí ~11\n\nUn depto de 100 m² en Villa Morra: ~USD 1.200/mes.\n\nEl inquilino paga por seguridad, equipamiento y servicios cerca.\n\nEn los slides está la cuenta.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
+  "fuente": "Fuente: La Nación (13/04/2026), Capadei, Remax, Civis · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Asunción · Barrios",
+      "titulo": "¿Qué barrio paga más alquiler?",
+      "texto": "Miramos el alquiler por m².",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "El promedio de la ciudad",
+      "prefijo": "USD",
+      "valor": "6 a 10",
+      "unidad": "",
+      "texto": "Alquiler mensual **por m²** en toda Asunción, según Capadei.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Villa Morra",
+      "valor": "12",
+      "unidad": "USD/m²",
+      "texto": "Se pide ~USD 12 por m² al mes: **por encima** del promedio de la ciudad.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Hagamos la cuenta",
+      "valor": "12",
+      "etiqueta": "USD por m² al mes",
+      "operacion": "× 100 m²",
+      "resultado": "1.200",
+      "texto": "USD al mes. Rango de la zona: 1.100 a 1.350.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Alquiler por m² (USD/mes)",
+      "items": [
+        {
+          "etiqueta": "Las Lomas",
+          "valor": "~13,50"
+        },
+        {
+          "etiqueta": "Manorá",
+          "valor": "~12,50"
+        },
+        {
+          "etiqueta": "Villa Morra",
+          "valor": "~12"
+        },
+        {
+          "etiqueta": "Ycuá Satí",
+          "valor": "~11"
+        }
+      ],
+      "etiqueta": "Más caro vs. más barato, en 100 m²",
+      "resultado": "~USD 250",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "¿Contra qué lo comparo?",
+      "barras": [
+        {
+          "etiqueta": "Promedio ciudad (punto medio)",
+          "valor_texto": "~8",
+          "valor_num": 8
+        },
+        {
+          "etiqueta": "Villa Morra",
+          "valor_texto": "~12",
+          "valor_num": 12
+        },
+        {
+          "etiqueta": "Las Lomas",
+          "valor_texto": "~13,50",
+          "valor_num": 13.5
+        }
+      ],
+      "titulo": "El barrio pesa en el alquiler",
+      "texto": "Seguridad, equipamiento y servicios cerca.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
