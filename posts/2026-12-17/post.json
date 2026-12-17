@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-17",
+  "pilar": "Hagamos la cuenta",
+  "tema": "Cuánta plata necesitás de verdad para arrancar",
+  "texto": "¿Cuánta plata necesitás para comprar un depto? Más que el precio.\n\nHagamos la cuenta 👇\n\nUn depto de 40 m² en Asunción, a ~USD 1.736/m², sale ~USD 69.400.\n\nSumale:\n• Gastos de compra (~2%): ~USD 1.400\n• Reserva para reparaciones: ~USD 1.400\n• 2 meses sin inquilino: ~USD 640\n\nTotal: ~USD 72.900, un 5% más que el precio.\n\nEn los slides está la cuenta completa.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
+  "fuente": "Fuente: Key-py, La Nación · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Primera inversión · Cuenta",
+      "titulo": "¿Cuánta plata necesitás?",
+      "texto": "Más que el precio del depto.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 1 · El precio",
+      "valor": "1.736",
+      "etiqueta": "USD por m² (mediana en Asunción)",
+      "operacion": "× 40 m²",
+      "resultado": "~69.400",
+      "texto": "USD por un depto de 40 m².",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 2 · Lo que se suma",
+      "items": [
+        {
+          "etiqueta": "Gastos de compra (~2%)",
+          "valor": "~1.400"
+        },
+        {
+          "etiqueta": "Reserva de reparaciones",
+          "valor": "~1.400"
+        },
+        {
+          "etiqueta": "2 meses sin inquilino",
+          "valor": "~640"
+        }
+      ],
+      "etiqueta": "Extras en USD",
+      "resultado": "~3.400",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · Lo que necesitás",
+      "valor": "72.900",
+      "unidad": "USD",
+      "texto": "69.400 + 3.400 de extras.\nEs **~5% más** que el precio del depto.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Precio vs. plata real (USD miles)",
+      "barras": [
+        {
+          "etiqueta": "Solo el precio",
+          "valor_texto": "~69,4",
+          "valor_num": 69.4
+        },
+        {
+          "etiqueta": "Lo que necesitás",
+          "valor_texto": "~72,9",
+          "valor_num": 72.9
+        }
+      ],
+      "titulo": "Planificá con el total, no el precio.",
+      "texto": "Ejemplo ilustrativo, compra al contado.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
