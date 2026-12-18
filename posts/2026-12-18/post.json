@@ -1,0 +1,102 @@
+{
+  "fecha": "2026-12-18",
+  "pilar": "Errores y mitos",
+  "tema": "Mito: el precio publicado es el precio final",
+  "texto": "Mito: \"el precio publicado es el precio final\".\n\nEn los portales ves lo que piden, no lo que se cierra.\n\nHagamos la cuenta 👇\nUn depto de 40 m² a ~USD 1.736/m² sale ~USD 69.440.\nCada 1% de diferencia son ~USD 694.\n\nSi lográs cerrar 5% abajo (supuesto de ejemplo), son ~USD 3.470. Más que los gastos de escritura.\n\nNo siempre se puede, pero preguntar no cuesta.\n\nDetalle en los slides.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
+  "fuente": "Fuente: Key-py (mayo 2026) · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Mito · Precio publicado",
+      "titulo": "¿El precio publicado es el final?",
+      "texto": "Es donde arranca la charla.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · Lo que piden",
+      "prefijo": "USD",
+      "valor": "1.736",
+      "unidad": "/m²",
+      "texto": "Mediana del **precio de oferta** de deptos en Asunción. Es lo que piden, no lo que se cierra.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Cuánto pesa 1%",
+      "valor": "69.440",
+      "etiqueta": "USD por un depto de 40 m²",
+      "operacion": "× 1%",
+      "resultado": "~694",
+      "texto": "USD por cada 1% de diferencia en el precio.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 3 · Un ejemplo (supuesto)",
+      "items": [
+        {
+          "etiqueta": "Precio publicado",
+          "valor": "69.440"
+        },
+        {
+          "etiqueta": "Cerrás 5% abajo",
+          "valor": "− 3.472"
+        }
+      ],
+      "etiqueta": "Precio de cierre",
+      "resultado": "65.968",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 4 · Lo que ahorrás",
+      "valor": "~3.470",
+      "unidad": "USD",
+      "texto": "Más que los gastos de escritura (~2%, ~USD 1.400). El 5% es un **supuesto**, no un dato.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Lo que nadie te cuenta",
+      "barras": [],
+      "titulo": "Lo publicado es un punto de partida",
+      "texto": "No siempre hay margen. Comparás, preguntás y recién ahí decidís.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
