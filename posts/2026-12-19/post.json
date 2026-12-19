@@ -1,0 +1,122 @@
+{
+  "fecha": "2026-12-19",
+  "pilar": "Paraguay vs. la región",
+  "tema": "Rentabilidad bruta del alquiler: Paraguay vs. la región",
+  "texto": "¿Dónde rinde más un alquiler: Paraguay, Argentina o Brasil?\n\nMiremos la renta bruta anual 👇\n\nBuenos Aires: ~6,2%\nBrasil: ~6,1%\nParaguay: ~6-7% (estimación)\n\nSon parecidas. Entonces la pregunta cambia: ¿cuánto te queda después de gastos y en qué moneda cobrás?\n\nEn los slides te muestro la comparación.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
+  "fuente": "Fuente: Reporte Inmobiliario, FipeZAP, Capadei, InfoCasas · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Paraguay · La región",
+      "titulo": "¿Dónde rinde más un alquiler?",
+      "texto": "Paraguay, Argentina y Brasil.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Buenos Aires",
+      "prefijo": "~",
+      "valor": "6,2",
+      "unidad": "%",
+      "texto": "Renta **bruta** anual de un depto en CABA, junio de 2026.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Brasil",
+      "prefijo": "~",
+      "valor": "6,1",
+      "unidad": "%",
+      "texto": "Renta **bruta** anual promedio del alquiler residencial, septiembre de 2026.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paraguay (estimación)",
+      "valor": "6-7",
+      "unidad": "%",
+      "texto": "Rango bruto que da el sector. Son cifras de años atrás: tomalo como **referencia**.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Lo que cambia el resultado",
+      "items": [
+        {
+          "etiqueta": "Meses sin inquilino",
+          "valor": "Vacancia"
+        },
+        {
+          "etiqueta": "Expensas e impuestos",
+          "valor": "Gastos"
+        },
+        {
+          "etiqueta": "Dólar, peso o real",
+          "valor": "Moneda"
+        }
+      ],
+      "etiqueta": "Mirá el neto, no el bruto",
+      "resultado": "Neto",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Renta bruta anual",
+      "barras": [
+        {
+          "etiqueta": "Buenos Aires",
+          "valor_texto": "~6,2%",
+          "valor_num": 6.2
+        },
+        {
+          "etiqueta": "Brasil",
+          "valor_texto": "~6,1%",
+          "valor_num": 6.1
+        },
+        {
+          "etiqueta": "Paraguay (estimación)",
+          "valor_texto": "~6-7%",
+          "valor_num": 6.5
+        }
+      ],
+      "titulo": "Parecido en bruto. Lo que importa es el neto.",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
