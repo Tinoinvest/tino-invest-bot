@@ -1,0 +1,90 @@
+{
+  "fecha": "2026-12-20",
+  "pilar": "Pregunta abierta",
+  "tema": "¿Barrio premium o zona más accesible?",
+  "texto": "¿Barrio premium o zona más accesible?\n\nEn Asunción el alquiler promedio ronda USD 6 a 10 por m². En Villa Morra, ~USD 12.\n\nUn depto de 60 m² sería ~USD 720/mes ahí, contra ~USD 480 con un promedio de ~USD 8.\n\nPero ojo: en el barrio premium también entrás pagando más. Más alquiler no siempre es más rentabilidad.\n\nY vos, ¿cuál elegirías? 👇\n\nComentá INFO y te escribo.",
+  "fuente": "Fuente: La Nación (13/04/2026), Capadei, Remax · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Asunción · Barrios",
+      "titulo": "¿Barrio premium o más accesible?",
+      "texto": "Vos, ¿cuál elegirías?",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "El alquiler promedio",
+      "prefijo": "USD",
+      "valor": "6 a 10",
+      "unidad": "/m²",
+      "texto": "Lo que se paga **por m² al mes** en Asunción, según la zona y el edificio.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "En Villa Morra",
+      "prefijo": "USD",
+      "valor": "~12",
+      "unidad": "/m²",
+      "texto": "Zona premium: **más alquiler por m²**, pero también se entra con más plata.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Un depto de 60 m²",
+      "valor": "12",
+      "etiqueta": "USD por m² en Villa Morra",
+      "operacion": "× 60 m²",
+      "resultado": "720",
+      "texto": "USD/mes. Con ~USD 8 por m² serían ~USD 480.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Alquiler por m² al mes",
+      "barras": [
+        {
+          "etiqueta": "Promedio Asunción (~)",
+          "valor_texto": "~USD 8",
+          "valor_num": 8
+        },
+        {
+          "etiqueta": "Villa Morra",
+          "valor_texto": "~USD 12",
+          "valor_num": 12
+        }
+      ],
+      "titulo": "Más alquiler no es más rentabilidad.",
+      "texto": "¿Qué elegirías vos?",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
