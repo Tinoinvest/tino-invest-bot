@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-21",
+  "pilar": "El dato de la semana",
+  "tema": "Crédito para vivienda: creció 26% en un año",
+  "texto": "¿Se está usando más crédito para la vivienda en Paraguay?\n\nSí: en octubre el saldo llegó a Gs. 11,51 billones, 26% más que un año antes 👇\n\nEs más del doble que al cierre de 2022.\n\nOjo: la tasa promedio en guaraníes subió 1,44 puntos en el año. Más crédito no significa crédito más barato.\n\nAntes de firmar, mirá tu cuota y cuánto pagás en total.\n\nEn los slides está la cuenta.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
+  "fuente": "Fuente: BCP (oct. 2026, preliminar) · Cálculos propios",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "El dato de la semana",
+      "titulo": "¿Más gente usa crédito para vivienda?",
+      "texto": "Un número para entender el mercado.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · El saldo",
+      "prefijo": "Gs.",
+      "valor": "11,51",
+      "unidad": "",
+      "texto": "**Billones** de guaraníes en créditos de vivienda vigentes en octubre de 2026.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Un año antes",
+      "valor": "9,13",
+      "etiqueta": "billones de Gs. en octubre 2025",
+      "operacion": "+ 2,38 billones",
+      "resultado": "11,51",
+      "texto": "Billones de Gs. en **octubre 2026**.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · Crecimiento en un año",
+      "valor": "26",
+      "unidad": "%",
+      "texto": "2,38 ÷ 9,13 = 0,26\nEs cuánto creció la **deuda total** para vivienda.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 4 · Restale la inflación",
+      "items": [
+        {
+          "etiqueta": "Crecimiento del crédito",
+          "valor": "26%"
+        },
+        {
+          "etiqueta": "Inflación interanual (oct.)",
+          "valor": "1,7%"
+        }
+      ],
+      "etiqueta": "Crecimiento real",
+      "resultado": "~24%",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Saldo en billones de Gs.",
+      "barras": [
+        {
+          "etiqueta": "Cierre 2022",
+          "valor_texto": "5,52",
+          "valor_num": 5.52
+        },
+        {
+          "etiqueta": "Cierre 2025",
+          "valor_texto": "9,53",
+          "valor_num": 9.53
+        },
+        {
+          "etiqueta": "Octubre 2026",
+          "valor_texto": "11,51",
+          "valor_num": 11.51
+        }
+      ],
+      "titulo": "Más crédito no es crédito más barato.",
+      "texto": "La tasa en Gs. subió 1,44 puntos en un año.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
