@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-22",
+  "pilar": "Primera inversión",
+  "tema": "Comprar en pozo vs. terminado",
+  "texto": "¿Comprar en pozo siempre es mucho más barato? 👇\n\nEn Asunción, el m² publicado en pozo está solo 1,9% abajo del de estrenar.\n\nEn 50 m² son ~USD 1.700: unos 4 meses de alquiler. Y en pozo no cobrás mientras dura la obra.\n\nSu ventaja suele ser pagar en cuotas. Su riesgo, los atrasos.\n\nCada proyecto es distinto: hacé la cuenta con el tuyo.\n\nSi estás pensando en tu primera inversión, comentá INFO y lo charlamos.",
+  "fuente": "Fuente: Keypy (05/2026), Capadei en La Nación · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Primera inversión",
+      "titulo": "¿En pozo es mucho más barato?",
+      "texto": "Hagamos la cuenta antes de elegir.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 1 · El precio por m²",
+      "valor": "1,9",
+      "unidad": "%",
+      "texto": "Menos cuesta el m² **en pozo** que a estrenar en Asunción, según precios publicados.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · En un depto de 50 m²",
+      "valor": "34",
+      "etiqueta": "USD de diferencia por m²",
+      "operacion": "× 50 m²",
+      "resultado": "1.700",
+      "texto": "USD de ahorro: **89.150** contra **90.850**.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 3 · Lo que no cobrás",
+      "valor": "1.700",
+      "etiqueta": "USD de ahorro",
+      "operacion": "÷ 400 de alquiler por mes",
+      "resultado": "~4",
+      "texto": "meses de alquiler. En obra, no cobrás.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Entonces, ¿qué cambia?",
+      "items": [
+        {
+          "etiqueta": "Pozo: cómo pagás",
+          "valor": "En cuotas"
+        },
+        {
+          "etiqueta": "Pozo: el riesgo",
+          "valor": "Atrasos"
+        },
+        {
+          "etiqueta": "Terminado: alquiler",
+          "valor": "Desde ya"
+        },
+        {
+          "etiqueta": "Terminado: el pago",
+          "valor": "Todo junto"
+        }
+      ],
+      "etiqueta": "Antes de firmar, mirá",
+      "resultado": "Plazo",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Antes de elegir",
+      "titulo": "No es solo precio: es tiempo y riesgo.",
+      "texto": "Pedí por escrito el plazo de entrega y qué pasa si se atrasa.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    }
+  ]
+}
