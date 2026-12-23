@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-12-23",
+  "pilar": "Barrios y ciudades",
+  "tema": "San Bernardino: cuánto puede ingresar un depto en verano",
+  "texto": "¿Cuánto puede ingresar un depto en San Bernardino en verano? 📍\n\nFuera de barrios cerrados se citaban USD 150 a 180 por noche (temporada 2025-26).\n\nA USD 150:\n30 noches = USD 4.500\n15 noches = USD 2.250\n\nSon escenarios, y antes de gastos. Ojo: la temporada es corta y el resto del año también cuesta.\n\nEn los slides va la cuenta.\n\n¿Querés ver cómo da la cuenta en tu caso? Comentá INFO y te escribo.",
+  "fuente": "Fuente: Última Hora (dic. 2025) · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "San Bernardino · Verano",
+      "titulo": "¿Cuánto deja un depto en Sanber?",
+      "texto": "El verano es fuerte, pero corto.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · La noche",
+      "prefijo": "USD",
+      "valor": "150–180",
+      "unidad": "",
+      "texto": "Por **noche**: depto fuera de barrio cerrado, según un broker (temporada 2025-26).",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Un escenario",
+      "valor": "150",
+      "etiqueta": "USD por noche (piso del rango)",
+      "operacion": "× 30 noches",
+      "resultado": "4.500",
+      "texto": "USD brutos, si lográs alquilar **30 noches**.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · Con la mitad de noches",
+      "valor": "2.250",
+      "unidad": "USD",
+      "texto": "Con **15 noches** en vez de 30, el ingreso bruto baja a la mitad.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 4 · Restale los gastos",
+      "items": [
+        {
+          "etiqueta": "Limpieza entre huéspedes",
+          "valor": "se resta"
+        },
+        {
+          "etiqueta": "Luz, agua e internet",
+          "valor": "se resta"
+        },
+        {
+          "etiqueta": "Mantenimiento todo el año",
+          "valor": "se resta"
+        },
+        {
+          "etiqueta": "Comisiones",
+          "valor": "se resta"
+        }
+      ],
+      "etiqueta": "Lo que te queda",
+      "resultado": "Neto",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Ingreso bruto del verano",
+      "barras": [
+        {
+          "etiqueta": "15 noches alquiladas",
+          "valor_texto": "USD 2.250",
+          "valor_num": 2250
+        },
+        {
+          "etiqueta": "30 noches alquiladas",
+          "valor_texto": "USD 4.500",
+          "valor_num": 4500
+        }
+      ],
+      "titulo": "En Sanber, hacé la cuenta por noches.",
+      "texto": "Y pensá qué pasa de marzo a noviembre.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
