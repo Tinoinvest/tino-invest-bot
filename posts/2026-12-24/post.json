@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-24",
+  "pilar": "Hagamos la cuenta",
+  "tema": "Cuánto te comen las expensas de un alquiler",
+  "texto": "Alquilás tu depto a Gs. 4,5 millones. ¿Son 54 millones al año?\n\nHagamos la cuenta 👇\n\nSi las expensas van incluidas (ej. Gs. 600.000) y está 1 mes vacío:\n\nCobrás 49,5 millones.\nPagás 7,2 de expensas.\nTe quedan 42,3: ~22% menos.\n\nY faltan impuestos y arreglos.\n\nAntes de comprar, preguntá cuánto son las expensas.\n\nLa cuenta está en los slides.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: Rio Times, Ubicaprop (2026) · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Alquiler · Expensas",
+      "titulo": "¿Cuánto te comen las expensas?",
+      "texto": "Hagamos la cuenta.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · El alquiler",
+      "prefijo": "Gs.",
+      "valor": "4,5",
+      "unidad": "M",
+      "texto": "Lo que se pide al mes por un **2 dormitorios** en Sajonia, Asunción (avisos, nov. 2026).",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Un mes vacío",
+      "valor": "4,5",
+      "etiqueta": "millones de Gs. por mes",
+      "operacion": "× 11 meses",
+      "resultado": "49,5 M",
+      "texto": "Lo que cobrás en el año. No son 54.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 3 · Las expensas",
+      "valor": "0,6",
+      "etiqueta": "millones por mes (ejemplo)",
+      "operacion": "× 12 meses",
+      "resultado": "7,2 M",
+      "texto": "Con el depto vacío, **igual las pagás**.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 4 · Lo que queda",
+      "items": [
+        {
+          "etiqueta": "Cobrado en 11 meses",
+          "valor": "49,5 M"
+        },
+        {
+          "etiqueta": "Expensas de 12 meses",
+          "valor": "− 7,2 M"
+        }
+      ],
+      "etiqueta": "Te queda al año",
+      "resultado": "42,3 M",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Contra los 54 millones",
+      "valor": "22",
+      "unidad": "%",
+      "texto": "**Menos**, aproximadamente. Y todavía faltan impuestos y reparaciones.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "Mismo alquiler, otras expensas",
+      "barras": [
+        {
+          "etiqueta": "Expensas Gs. 300.000",
+          "valor_texto": "45,9 M",
+          "valor_num": 45.9
+        },
+        {
+          "etiqueta": "Expensas Gs. 600.000",
+          "valor_texto": "42,3 M",
+          "valor_num": 42.3
+        },
+        {
+          "etiqueta": "Expensas Gs. 1.500.000",
+          "valor_texto": "31,5 M",
+          "valor_num": 31.5
+        }
+      ],
+      "titulo": "Preguntá las expensas antes de comprar.",
+      "texto": "Lo que queda al año, en guaraníes.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
