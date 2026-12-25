@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-25",
+  "pilar": "Errores y mitos",
+  "tema": "Error: pagar la seña antes de revisar el título",
+  "texto": "¿Te gustó un depto y ya querés señarlo para que no se te escape?\n\nFrená un segundo.\n\nCon un precio de ~USD 75.000, una seña del 10% son ~USD 7.500.\n\nEl informe que muestra dueño, hipotecas y embargos tiene una tasa de ~Gs. 35.000, sin honorarios.\n\nPrimero se revisa, después se paga. Si hay un problema, recuperar la plata puede llevar años.\n\nEn los slides, qué mirar 👇\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: La Nación (Foco), Nexio · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Antes de señar",
+      "titulo": "¿Señás antes de ver el título?",
+      "texto": "Un error que puede salir caro.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Lo que ponés en juego",
+      "valor": "75.000",
+      "etiqueta": "USD, un depto de ejemplo",
+      "operacion": "× 10% de seña",
+      "resultado": "7.500",
+      "texto": "USD que entregás **antes** de escriturar.",
+      "titulo": "",
+      "prefijo": "",
+      "unidad": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Lo que cuesta mirar",
+      "valor": "35.123",
+      "unidad": "Gs.",
+      "texto": "Tasa del informe registral: muestra dueño, **hipotecas y embargos**. Sin honorarios.",
+      "titulo": "",
+      "prefijo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Antes de pagar, revisá",
+      "items": [
+        {
+          "etiqueta": "¿El título es del vendedor?",
+          "valor": "Registro"
+        },
+        {
+          "etiqueta": "¿Hay hipoteca o embargo?",
+          "valor": "Registro"
+        },
+        {
+          "etiqueta": "¿El vendedor está inhibido?",
+          "valor": "Aparte"
+        },
+        {
+          "etiqueta": "¿Impuesto inmobiliario ok?",
+          "valor": "Comuna"
+        }
+      ],
+      "etiqueta": "Si algo no cierra",
+      "resultado": "Frená",
+      "titulo": "",
+      "texto": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "operacion": "",
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Ojo con los tiempos",
+      "prefijo": "",
+      "valor": "15",
+      "unidad": "días",
+      "texto": "**Hábiles**: el plazo legal máximo para el informe. Pedilo antes de comprometer una fecha.",
+      "titulo": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "La regla simple",
+      "titulo": "Primero se revisa. Después se paga.",
+      "texto": "El informe no reserva el inmueble: coordiná los pasos con tu escribano.",
+      "barras": [],
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "items": []
+    }
+  ]
+}
