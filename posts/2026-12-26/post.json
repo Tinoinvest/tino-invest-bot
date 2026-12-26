@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-26",
+  "pilar": "Hagamos la cuenta",
+  "tema": "Lote en cuotas: cuánto terminás pagando",
+  "texto": "¿Un lote en cuotas de Gs. 2,2 millones suena accesible?\n\nHagamos la cuenta 👇\n\nUn aviso en Luque lo ofrece a Gs. 245 millones.\n\nEn cuotas: 45 millones de entrega + 156 cuotas.\nTotal: Gs. 388,2 millones, 58% más.\n\nPagás en 13 años, pero financiarte cuesta. Preguntá si la cuota se reajusta.\n\nEn los slides está la cuenta.\n\nComentá INFO y te paso más detalle.",
+  "fuente": "Fuente: aviso en Propiedades-Py (dic 2026) · Estimaciones propias",
+  "slides": [
+    {
+      "tipo": "portada",
+      "kicker": "Lote en cuotas",
+      "titulo": "¿Cuánto terminás pagando?",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "Hagamos la cuenta de un lote.",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "numero",
+      "kicker": "Paso 1 · De una vez",
+      "titulo": "",
+      "prefijo": "Gs.",
+      "valor": "245",
+      "unidad": "M",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "Precio de oferta de un lote en Luque, según **un aviso** (no es un promedio).",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "cuenta",
+      "kicker": "Paso 2 · Las cuotas",
+      "titulo": "",
+      "prefijo": "",
+      "valor": "2,2",
+      "unidad": "",
+      "etiqueta": "millones de Gs. por mes",
+      "operacion": "× 156 meses",
+      "resultado": "343,2",
+      "texto": "Millones de Gs. en cuotas, durante 13 años.",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "destacado",
+      "kicker": "Paso 3 · Sumá la entrega",
+      "titulo": "",
+      "prefijo": "",
+      "valor": "388,2",
+      "unidad": "M",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "45 M de entrega + 343,2 M en cuotas.\nSon **58% más** que el precio de oferta.",
+      "items": [],
+      "barras": []
+    },
+    {
+      "tipo": "lista",
+      "kicker": "Paso 4 · Qué significa",
+      "titulo": "",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "Interés anual implícito",
+      "operacion": "",
+      "resultado": "~9,6%",
+      "texto": "",
+      "items": [
+        {
+          "etiqueta": "Diferencia total",
+          "valor": "Gs. 143,2 M"
+        },
+        {
+          "etiqueta": "Saldo que financiás",
+          "valor": "Gs. 200 M"
+        },
+        {
+          "etiqueta": "Reajuste de la cuota",
+          "valor": "No figura"
+        }
+      ],
+      "barras": []
+    },
+    {
+      "tipo": "cierre",
+      "kicker": "De una vez vs. en cuotas",
+      "titulo": "Mirá el total, no solo la cuota.",
+      "prefijo": "",
+      "valor": "",
+      "unidad": "",
+      "etiqueta": "",
+      "operacion": "",
+      "resultado": "",
+      "texto": "La inflación puede aliviar una cuota fija. Confirmá que lo sea.",
+      "items": [],
+      "barras": [
+        {
+          "etiqueta": "Precio de oferta",
+          "valor_texto": "Gs. 245 M",
+          "valor_num": 245
+        },
+        {
+          "etiqueta": "Entrega + 156 cuotas",
+          "valor_texto": "Gs. 388,2 M",
+          "valor_num": 388.2
+        }
+      ]
+    }
+  ]
+}
